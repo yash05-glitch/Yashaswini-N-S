@@ -1,0 +1,6 @@
+{
+  "name": "SoilCare – Smart Soil Testing Appointment & Digital Report Portal",
+  "description": "Healthy Soil, Better Crops, Brighter Future. Connect farmers with soil-testing laboratories, book appointments, track samples, and download digital soil health reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
